@@ -130,7 +130,10 @@ GROUP BY rlyear , "Channel"
 )
 ORDER BY "Year", "Channel"
 ```
-<img width="1504" height="756" alt="image" src="https://github.com/user-attachments/assets/f0fb373d-1510-4b41-a5b1-b5e5752c447c" />
+<img width="1647" height="724" alt="image" src="https://github.com/user-attachments/assets/c0a668d4-5e24-4ee6-b35d-cfd610c68237" />
+
+
+
 
 
 
