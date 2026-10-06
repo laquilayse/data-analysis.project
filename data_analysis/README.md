@@ -110,7 +110,7 @@ ORDER BY margin_prc DESC
 <td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0.0306</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0.6614</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">19372.6507</td></tr>
 </tbody></table>
 
-There is a huge gap (>13%) in margin rate between direct channels and delivery platforms, because of the commision fee. But delivery platforms in summary generate much more revenue then direct digital channel. Every time when costumer makes an order through a third-party delivery platform, the business loses 14% of margin. Is it getting any better over time?
+There is a huge gap (>13%) in margin rate between direct channels and delivery platforms, because of the commision fee. But delivery platforms in summary generate much more revenue then direct digital channel. Every time when costumer makes an order through a third-party delivery platform, the business loses 14% of margin. What are the trends, is it getting any better over time?
 
 
 #### Step 3. Channels dynamics overview
@@ -130,7 +130,10 @@ GROUP BY rlyear , "Channel"
 )
 ORDER BY "Year", "Channel"
 ```
-<img width="1647" height="724" alt="image" src="https://github.com/user-attachments/assets/c0a668d4-5e24-4ee6-b35d-cfd610c68237" />
+<<img width="1647" height="731" alt="динаміка скрін" src="https://github.com/user-attachments/assets/29542f3b-30ee-43d3-926b-7f60f3f3a7c3" />
+>
+
+Unfortunately, direct channels are the main segments that are dragging down total revenue, while delivery platforms are relatively stable. With primarly profitable channels declining, overall profit is experiencing an even greater decline.
 
 
 
