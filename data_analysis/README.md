@@ -30,7 +30,7 @@ OR "Description" LIKE 'Net%'
 <tr><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">NET PROFIT (EBIT)</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">Net Margin: 13.6%</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">38986.72</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">13.60%</td></tr></tbody></table>
 
 In 2023-2025 the restaurant generated £287.4k in operating revenue, with a gross margin of 76.5% and an EBIT margin of 13.6%.
-But how many of the revenue each channels generates?
+How many of the revenue each channels generates?
 
 <br>
 
@@ -133,7 +133,9 @@ ORDER BY "Year", "Channel"
 <<img width="1647" height="731" alt="динаміка скрін" src="https://github.com/user-attachments/assets/29542f3b-30ee-43d3-926b-7f60f3f3a7c3" />
 >
 
-Unfortunately, direct channels are the main segments that are dragging down total revenue, while delivery platforms are relatively stable. With primarly profitable channels declining, overall profit is experiencing an even greater decline.
+Unfortunately, direct channels are the main segments that are dragging down total revenue (21% and 59% decline in 3 years), while delivery platforms are relatively stable. With primarly profitable channels declining, overall margin and profit experiencing an even faster decline.
+
+
 
 
 
