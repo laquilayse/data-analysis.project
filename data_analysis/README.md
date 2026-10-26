@@ -110,7 +110,7 @@ ORDER BY margin_prc DESC
 <td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0.0306</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0.6614</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">19372.6507</td></tr>
 </tbody></table>
 
-There is a huge gap (>13%) in margin rate between direct channels and delivery platforms, because of the commision fee. But delivery platforms in summary generate much more revenue then direct digital channel. Every time when costumer makes an order through a third-party delivery platform, the business loses 14% of margin. What are the trends, is it getting any better over time?
+There is a huge gap (>13%) in margin rate between direct channels and delivery platforms, because of the commision fee. But delivery platforms in summary generate much more revenue then direct digital channel. Every time when costumer makes an order through a third-party delivery platform, the business loses minimum 14% of margin. Now let's look at the trends.
 
 
 #### Step 3. Channels dynamics overview
@@ -133,7 +133,15 @@ ORDER BY "Year", "Channel"
 <<img width="1647" height="731" alt="динаміка скрін" src="https://github.com/user-attachments/assets/29542f3b-30ee-43d3-926b-7f60f3f3a7c3" />
 >
 
-Unfortunately, direct channels are the main segments declining and dragging down total revenue. Website has the greatest decline (59%), while delivery platforms maintain stability. 
+Total revenue declined by 24% over the study period. Unfortunately, direct channels are the ones that dragging down total revenue with In-Store POS declining by 21% and Website by 59%. 
+It is worth noting that website as the direct digital channel has the greatest decline, while third-party delivery platforms maintain relatively stable. 
+
+## OBJECTIVE _. ///////
+
+
+
+
+
 
 
 
