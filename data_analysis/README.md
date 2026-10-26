@@ -133,7 +133,7 @@ ORDER BY "Year", "Channel"
 <<img width="1647" height="731" alt="динаміка скрін" src="https://github.com/user-attachments/assets/29542f3b-30ee-43d3-926b-7f60f3f3a7c3" />
 >
 
-Unfortunately, direct channels are the main segments that are dragging down total revenue (21% and 59% decline in 3 years), while delivery platforms are relatively stable. With primarly profitable channels declining, overall margin and profit experiencing an even faster decline.
+Unfortunately, direct channels are the main segments declining and dragging down total revenue. Website has the greatest decline (59%), while delivery platforms maintain stability. 
 
 
 
