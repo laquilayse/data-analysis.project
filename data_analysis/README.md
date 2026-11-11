@@ -1,6 +1,6 @@
 # Multi-channel restaurant analysis 
 
-### 🔘 This project focused on analysing the efficiency of restaurant distribution channels and identifying the ways to optimize the channel structure.
+### 🔘 This project focused on analysing the efficiency of restaurant distribution channels and identifying the ways to optimise the channel structure.
 <br>
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -48,7 +48,7 @@ We should check if the largest channels are also the most profitable ones.
 
 <br>
 
-#### Step 2. Channel margin evaluation
+#### Step 3. Channel margin evaluation
 Since the primary report did not break down costs by channel, each cost item was allocated to channels based on the economic logic of its origin (detailed allocation methodology — here).
 
 - Apply channel-specific cost rates 
@@ -110,10 +110,11 @@ ORDER BY margin_prc DESC
 <td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0.0306</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">0.6614</td><td style="border-color:inherit;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;overflow:hidden;padding:10px 5px;text-align:left;vertical-align:top;word-break:normal">19372.6507</td></tr>
 </tbody></table>
 
-There is a huge gap (>13%) in margin rate between direct channels and delivery platforms, because of the commision fee. But delivery platforms in summary generate much more revenue then direct digital channel. Every time when costumer makes an order through a third-party delivery platform, the business loses minimum 14% of margin. Now let's look at the trends.
+There is a huge gap (>13%) in margin rate between direct channels and delivery platforms, because of the commision fee. 
+Delivery platforms in summary generate much more revenue then direct digital channel. Every time when costumer makes an order through a third-party delivery platform, the business loses minimum 14% of margin. Now let's look at the trends.
 
 
-#### Step 3. Channels dynamics overview
+#### Step 4. Channels dynamics overview
 - Look how channels perform over years, visualise it with a barchart
 ```sql
 SELECT * FROM 
@@ -133,10 +134,16 @@ ORDER BY "Year", "Channel"
 <<img width="1647" height="731" alt="динаміка скрін" src="https://github.com/user-attachments/assets/29542f3b-30ee-43d3-926b-7f60f3f3a7c3" />
 >
 
-Total revenue declined by 24% over the study period. Unfortunately, direct channels are the ones that dragging down total revenue with In-Store POS declining by 21% and Website by 59%. 
-It is worth noting that website as the direct digital channel has the greatest decline, while third-party delivery platforms maintain relatively stable. 
+Total revenue declined by 24% over the study period. In-Store - 21%, Website - 59%, Deliveroo - 0%, JustEat - 11%.
+Website has decreased way more than other channels, maybe there is other reasons for that, except the overall trend.
+Third-party delivery platforms maintain relatively stable, which means they retain/gain clients more effectively. 
 
-## OBJECTIVE _. ///////
+## OBJECTIVE 2️⃣. Explore digital channels behaviour
+<br>
+- 
+
+#### Step 1. 
+
 
 
 
