@@ -111,7 +111,7 @@ ORDER BY margin_prc DESC
 </tbody></table>
 
 There is a huge gap (>13%) in margin rate between direct channels and delivery platforms, because of the commision fee. 
-Delivery platforms in summary generate much more revenue then direct digital channel. Every time when costumer makes an order through a third-party delivery platform, the business loses minimum 14% of margin. Now let's look at the trends.
+Delivery platforms in summary generate much more revenue then direct digital channel. Every time when costumer makes an order through a third-party delivery platform, the business loses at least 14% of margin. Now let's look at the trends.
 
 
 #### Step 4. Channels dynamics overview
@@ -135,12 +135,25 @@ ORDER BY "Year", "Channel"
 >
 
 Total revenue declined by 24% over the study period. In-Store - 21%, Website - 59%, Deliveroo - 0%, JustEat - 11%.
-Website has decreased way more than other channels, maybe there is other reasons for that, except the overall trend.
+Website has decreased way more than other channels, which can't be explained by only overall trend.
 Third-party delivery platforms maintain relatively stable, which means they retain/gain clients more effectively. 
+
+### KEY INSIGHTS
+ 
+##### 
+- Revenue declined in three of the four channels at very different rates. This analysis assumes the decline reflects a general fall in demand, although the data cannot confirm the cause. Retaining customers has the highest potential per £1 (79-82p of margin vs 13p from shifting orders between channels), but its achievable size and cost are unknown.
+##### 
+- In-store has the highest margin and the largest base, so each retained £1 is worth the most there. Whether it is the best place to invest depends on retention costs, which the data cannot show.
+##### 
+- The website declined by 59% (vs 21% in-store and 8% for platforms combined), most sharply in 2024, when both delivery platforms grew. This is consistent with customers moving between digital channels. Monthly data allows testing this, which is the focus of Objective 2.
+
+
+
+
+
 
 ## OBJECTIVE 2️⃣. Explore digital channels behaviour
 <br>
-- 
 
 #### Step 1. 
 
